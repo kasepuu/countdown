@@ -15,7 +15,8 @@
 
 ## Technologies Used
 
-- HTML5
-- CSS3
-- JavaScript (ES6+)
+- react vite
+- 
+- 
+- 
 - LocalStorage for data persistence 
